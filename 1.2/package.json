@@ -1,0 +1,13 @@
+{
+    "name": "test-js",
+    "version": "1.0.0",
+    "description": "test-js",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "keywords": ["test"],
+    "author": "Frey",
+    "license": "MIT"
+}
